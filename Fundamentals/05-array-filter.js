@@ -27,3 +27,15 @@ let patientNames=hospitalPatients.map(function(patients){
     return patients.name +"-"+"Age:"+patients.age;
 });
 console.log("Patient Names:", patientNames);
+
+// Filter and Map Methods
+
+let pendingPatients=hospitalPatients.filter(function(patients){
+    return patients.status==="Pending";
+
+})
+
+let patientNamesPending =pendingPatients.map(function(patients){
+    return `${patients.name}`;
+});
+console.log("Pending Patient Names:", patientNamesPending);
