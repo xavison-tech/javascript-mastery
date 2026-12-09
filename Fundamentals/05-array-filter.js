@@ -39,3 +39,45 @@ let patientNamesPending =pendingPatients.map(function(patients){
     return `${patients.name}`;
 });
 console.log("Pending Patient Names:", patientNamesPending);
+
+
+// Map and FIlter chaining function
+
+let admintedPatients=hospitalPatients.filter(function(patients){
+    return patients.status==="Admitted" || patients.age<=18;
+}).map(function(patient){
+    return  patient.name
+});
+console.log('Admitted Patients Names:', admintedPatients);
+
+
+// Find Method -> returns the first element that satisfies a given condition as a object not an array.
+
+let patient=hospitalPatients.find(function(patients){
+    return patients.age > 60;
+});
+console.log(" Patient:", patient);
+
+let pendingPatient=hospitalPatients.find(function(patients){
+    return patients.status==="Pending";
+});
+console.log("Pending Patient:", pendingPatient);
+
+// Some Method -> returns true if at least one element in the array satisfies a given condition, otherwise returns false.
+let hasDischargedPatients = hospitalPatients.some(function(patient) {
+    return patient.status === "Discharged";
+});
+console.log("Has Discharged Patients:", hasDischargedPatients); 
+
+// Every Method -> returns true if all elements in the array satisfy a given condition, otherwise returns false.
+
+
+let isAllPattientAged15 = hospitalPatients.every(function(patient) {
+    return patient.age >= 15;
+});
+console.log("All Patients Aged 15 or Older:", isAllPattientAged15);
+
+let patientList =hospitalPatients.some(function(patient){
+    return patient.age >= 60 && patient.status==="Admitted";
+});
+console.log("Is there any patient aged 60 or older and admitted?", patientList);
