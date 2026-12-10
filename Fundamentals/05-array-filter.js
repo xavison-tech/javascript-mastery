@@ -81,3 +81,43 @@ let patientList =hospitalPatients.some(function(patient){
     return patient.age >= 60 && patient.status==="Admitted";
 });
 console.log("Is there any patient aged 60 or older and admitted?", patientList);
+
+let patientNmaes=hospitalPatients.map(function(patient){
+    return patient.name;
+})
+
+console.log("Patient Names:", patientNmaes);
+
+let ageAbove30=hospitalPatients.filter(function(patient){
+    return patient.age > 30;
+});
+console.log("Patients Aged Above 30:", ageAbove30);
+
+let upperCaseNames=hospitalPatients.map(function(patient){
+    return patient.name.toUpperCase();
+}
+);
+console.log("Uppercase Patient Names:", upperCaseNames); 
+
+let findPeter=hospitalPatients.filter(function(patient){
+    return patient.name==="Peter";
+});
+console.log("Find Peter",findPeter);
+
+let isPatient18=hospitalPatients.some(function(patient){
+    return patient.age < 18
+})
+console.log(isPatient18)
+
+let hasPatient10=hospitalPatients.every(function(patient){
+    return patient.age >10;
+});
+console.log(hasPatient10);
+
+let isAdmitted=hospitalPatients.filter(function(patient){
+    return patient.status==="Admitted" && patient.age >=18;
+}).map(function(patient){
+    return patient.name.toUpperCase();
+});
+
+console.log(isAdmitted);
