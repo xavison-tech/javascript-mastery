@@ -121,3 +121,12 @@ let isAdmitted=hospitalPatients.filter(function(patient){
 });
 
 console.log(isAdmitted);
+
+// Reduce mthod -> used to reduce all elements of an array into a single value.
+let pending_Patient=hospitalPatients.reduce(function(acc,curr){
+    if(patient.status==="Admitted"){
+        return acc+1
+    }
+    return acc
+},0)
+console.log("totalPatientAge",pending_Patient);
