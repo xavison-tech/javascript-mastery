@@ -130,3 +130,11 @@ let pending_Patient=hospitalPatients.reduce(function(acc,curr){
     return acc
 },0)
 console.log("totalPatientAge",pending_Patient);
+
+let ageAbove40=hospitalPatients.find(function(patient){
+    if(patient.status==="Admitted" && patient.age> 40){
+    return patient
+    }
+})
+
+console.log(ageAbove40)
