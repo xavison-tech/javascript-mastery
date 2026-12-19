@@ -1,8 +1,15 @@
 let numbers = [10, 20, 30, 40, 50];
 
-let reversed=[]
+let left=0;
+let right=numbers.length-1
 
-for(let i=numbers.length-1;i>=0;i--){
-     reversed.push(numbers[i])
+while(left<right){
+    let temp=numbers[left];
+    numbers[left]=numbers[right];
+    numbers[right]=temp
+
+    left++;
+    right--
 }
-console.log(reversed)
+
+console.log(numbers)
