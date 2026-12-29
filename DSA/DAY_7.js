@@ -10,3 +10,13 @@ for (let i = 1; i < numbers.length; i++) {
 }
 
 console.log(numbers.slice(0, position));
+
+
+for (let i = 0; i < numbers.length - 1; i++) {
+    if (numbers[i] === numbers[i + 1]) {
+        numbers.splice(i + 1, 1);
+        i--;
+    }
+}
+
+console.log(numbers);
