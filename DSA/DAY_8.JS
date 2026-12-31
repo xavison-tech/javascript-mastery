@@ -1,4 +1,6 @@
 
+// Find missingNumber
+
 let numbers = [1, 2, 4, 5];
 
 let n = numbers.length + 1;

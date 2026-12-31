@@ -1,3 +1,5 @@
+
+// Remove duplicates
 let numbers = [1, 1, 2, 2, 3, 3, 4, 5, 5];
 
 let position = 1;
